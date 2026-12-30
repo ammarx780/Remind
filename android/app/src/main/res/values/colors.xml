@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matches AppTheme.background = Color(0xFFF5F7FA) -->
+    <color name="app_background">#F5F7FA</color>
+	<color name="ic_launcher_background">#5B8FD8</color>
+</resources>
